@@ -1,0 +1,92 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    
+    background-color:rgb(33, 33, 33);
+}
+h1{
+    height: 80px;
+    text-align: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: calc(100vh - 80px);
+}
+.box{
+    /* border: 2px solid white; */
+    border-radius: 25px;
+    background: linear-gradient(160deg, #26c6da, #3f51b5);
+    color: white;
+    padding: 20px;
+}
+.inp{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 10px;
+}
+.inp input{
+    flex: 1;
+    height: 30px;
+    border-radius: 20px;
+    border: none;
+    padding: 5px 10px;
+}
+.inp input:focus {
+    outline: none;
+}
+.inp button{
+    padding: 15px;
+    border-radius: 50%;
+    display: flex;
+    height: 40px;
+    border: none;
+    justify-content: center;
+    align-items: center;
+}
+.inp button:hover{
+    cursor: pointer;
+}
+.content{
+    margin: 30px;
+}
+.img{
+    display: flex;
+    justify-content: center;
+}
+.data{
+    margin-top: 20px;
+}
+.temp{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.temp,.city{
+    text-align: center;
+}
+.other-cont{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.humid,.wind{
+    display: flex;
+    gap: 8px;
+}
+#data{
+    font-size:x-large;
+}
+.name{
+    font-size: large;
+}

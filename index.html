@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=foggy" />
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=air" />
+</head>
+<body>
+    <h1>Weather App</h1>
+    <div class="container">
+    <div class="box">
+        <div class="inp">
+            <input type="text" placeholder="Enter Your City">
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div class="content">
+            <div class="img">
+                <img src="sun.png" alt="" height="100px" width="100px">
+            </div>
+            <div class="data">
+
+                <div class="temp">
+                    <img src="temperature.png" height="40px" alt="">
+                 <h1>0°C</h1>   
+                </div>
+                <div class="city"><h2>
+                    
+                </h2></div>
+                <div class="other-cont">
+                    <div class="humid">
+                        <span class="material-symbols-outlined">foggy</span>
+                        <div class="humid-per">
+                            <p id="data-humid">0%</p>
+                        <p class="name">humidity</p></div>
+                    </div>
+                    <div class="wind">
+                        <span class="material-symbols-outlined">air</span>
+                        <div class="wind-per">
+                            <p id="data-wind">0Km/hr</p>
+                        <p class="name">windspeed</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
